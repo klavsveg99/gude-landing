@@ -2260,10 +2260,31 @@ footer {
     background: var(--bg);
 }
 
-.kaminmalka-promo-logo {
-    width: auto;
-    height: 46px;
+.kaminmalka-promo-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
     flex-shrink: 0;
+    color: var(--text);
+}
+
+.kaminmalka-promo-mark {
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+}
+
+.kaminmalka-promo-name {
+    font-family: 'Spectral', Georgia, serif;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+    line-height: 1;
+    white-space: nowrap;
+}
+
+.kaminmalka-promo-name em {
+    font-style: italic;
 }
 
 .kaminmalka-promo-copy {
@@ -2448,8 +2469,13 @@ footer {
         padding: 28px 24px;
     }
 
-    .kaminmalka-promo-logo {
-        height: 36px;
+    .kaminmalka-promo-mark {
+        width: 34px;
+        height: 34px;
+    }
+
+    .kaminmalka-promo-name {
+        font-size: 19px;
     }
 
     .kaminmalka-promo h3 {
