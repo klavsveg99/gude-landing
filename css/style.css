@@ -2249,21 +2249,21 @@ footer {
     gap: 36px;
     margin-top: 56px;
     padding: 32px 36px;
-    background: var(--accent-dark);
-    color: var(--cream);
+    background: var(--card-bg);
+    color: var(--text);
+    border: 2px solid var(--border);
     text-decoration: none;
     transition: background 0.25s ease;
 }
 
 .kaminmalka-promo:hover {
-    background: #9c4619;
+    background: var(--bg);
 }
 
 .kaminmalka-promo-logo {
     width: auto;
     height: 46px;
     flex-shrink: 0;
-    filter: brightness(0) invert(1);
 }
 
 .kaminmalka-promo-copy {
@@ -2278,7 +2278,7 @@ footer {
     font-size: 11px;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: var(--cream);
+    color: var(--accent);
 }
 
 .kaminmalka-promo h3 {
@@ -2287,14 +2287,14 @@ footer {
     font-size: 22px;
     letter-spacing: -0.01em;
     text-transform: uppercase;
-    color: var(--cream);
+    color: var(--text);
 }
 
 .kaminmalka-promo p {
     max-width: 640px;
     font-size: 15px;
     line-height: 1.65;
-    color: var(--cream);
+    color: var(--text-light);
 }
 
 .kaminmalka-promo-cta {
@@ -2306,7 +2306,7 @@ footer {
     font-size: 11px;
     letter-spacing: 0.12em;
     text-transform: uppercase;
-    color: var(--cream);
+    color: var(--accent-dark);
     text-decoration: underline;
     text-underline-offset: 3px;
 }
