@@ -2328,8 +2328,7 @@ footer {
     letter-spacing: 0.12em;
     text-transform: uppercase;
     color: var(--accent-dark);
-    text-decoration: underline;
-    text-underline-offset: 3px;
+    text-decoration: none;
 }
 
 .kaminmalka-promo-cta i {
